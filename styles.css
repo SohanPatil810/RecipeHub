@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #25313d;
+  background: #f6f7f2;
+}
+
+.site-header {
+  padding: 28px 16px;
+  text-align: center;
+  color: #ffffff;
+  background: #2e6f68;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.container {
+  width: min(1100px, calc(100% - 32px));
+  margin: 28px auto;
+}
+
+.search-section {
+  margin-bottom: 24px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 1px solid #cfd7d4;
+  border-radius: 6px;
+}
+
+.search-form button,
+.recipe-card button,
+.close-button {
+  padding: 12px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: #d85f35;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.search-form button:hover,
+.recipe-card button:hover,
+.close-button:hover {
+  background: #bf4e28;
+}
+
+.message {
+  min-height: 24px;
+  margin: 12px 0 0;
+  color: #5f6d68;
+}
+
+.message.error {
+  color: #b53131;
+}
+
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.recipe-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e0e6e3;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(32, 42, 49, 0.08);
+}
+
+.recipe-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #dde5e0;
+}
+
+.recipe-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px;
+}
+
+.recipe-card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.recipe-card button {
+  margin-top: auto;
+}
+
+.details-panel {
+  margin-top: 28px;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #dce4e0;
+  border-radius: 8px;
+}
+
+.details-panel h2,
+.details-panel h3 {
+  margin-top: 0;
+}
+
+.details-panel li {
+  margin-bottom: 8px;
+}
+
+.close-button {
+  margin-bottom: 18px;
+  background: #4c6874;
+}
+
+.close-button:hover {
+  background: #3d5660;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .search-form {
+    flex-direction: column;
+  }
+
+  .site-header {
+    padding: 22px 16px;
+  }
+}

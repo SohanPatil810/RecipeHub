@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Blog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Recipe Blog</h1>
+  </header>
+
+  <main class="container">
+    <section class="search-section">
+      <form id="search-form" class="search-form">
+        <input
+          id="search-input"
+          type="text"
+          placeholder="Search recipes, like chicken or pasta"
+          aria-label="Search recipes"
+        >
+        <button type="submit">Search</button>
+      </form>
+      <p id="message" class="message">Search for a recipe to get started.</p>
+    </section>
+
+    <section id="recipes" class="recipe-grid" aria-live="polite"></section>
+
+    <section id="details" class="details-panel hidden">
+      <button id="close-details" class="close-button" type="button">Close</button>
+      <div id="details-content"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
