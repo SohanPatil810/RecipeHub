@@ -27,10 +27,11 @@ The project is intentionally beginner-friendly. The code is split into three mai
 
 ```text
 RecipeHub/
-├── index.html
-├── styles.css
-├── script.js
-└── README.md
+|-- index.html
+|-- styles.css
+|-- script.js
+|-- README.md
+`-- .gitignore
 ```
 
 ## File Overview
