@@ -1,4 +1,4 @@
-const API_KEY = "44822bf34c134326b26b38e7093ffcf2";
+const API_KEY = "Your Api Key";
 const BASE_URL = "https://api.spoonacular.com/recipes";
 
 const searchForm = document.getElementById("search-form");
